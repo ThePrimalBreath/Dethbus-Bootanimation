@@ -39,7 +39,7 @@ There are two ways to install it. Option 1 needs no PC and works with a write-pr
 4. Reboot.
 
 > [!NOTE]
-> The module's own README lists MIUI and HyperOS as not tested yet, and notes that KernelSU can keep showing "flashing" after it finishes: once the log says "Done", go back. Optional settings (resolution, fps, install location) go in `/sdcard/cfg.txt`, as described in its README.
+> Tested and working on HyperOS 3 (Redmi Note 15 5G), even though the module's own README lists MIUI and HyperOS as not tested yet. It also notes that KernelSU can keep showing "flashing" after it finishes: once the log says "Done", go back. Optional settings (resolution, fps, install location) go in `/sdcard/cfg.txt`, as described in its README.
 
 ### Option 2: Replace the zip by hand
 
