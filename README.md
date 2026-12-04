@@ -8,7 +8,7 @@
 [![Downloads](https://img.shields.io/github/downloads/ThePrimalBreath/dethbus-bootanimation/total?style=flat-square)](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases)
 [![License](https://img.shields.io/github/license/ThePrimalBreath/dethbus-bootanimation?style=flat-square)](LICENSE)
 
-<img src="assets/preview.gif" alt="The Vancouver Dethbus logo spins up throwing sparks, zips away, then flashes back in and spins down to a stop" width="260">
+<img src="assets/preview.webp" alt="The Vancouver Dethbus logo spins up throwing sparks, zips away, then flashes back in and spins down to a stop" width="260">
 
 </div>
 
@@ -42,7 +42,7 @@ To go back, delete the new file and rename `bootanimation.zip.bak` back to `boot
 
 ## Usage
 
-Nothing to run: it plays on every boot. The GIF above is a reduced preview of the real animation.
+Nothing to run: it plays on every boot. The preview above is a reduced version of the real animation.
 
 ## Limitations
 
