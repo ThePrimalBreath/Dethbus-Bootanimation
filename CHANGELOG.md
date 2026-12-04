@@ -8,4 +8,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 ### Added
 
 - Vancouver Dethbus boot animation: logo hold, spin-up with sparks and distortion waves, zip out, accelerating flash back in, spin down to a seamless loop.
-- README preview GIF and social preview image.
+- README preview animation and social preview image.
+- Install instructions for the Video to Bootanimation module, with credit to rhythmcache.

@@ -22,23 +22,37 @@ A full-screen boot animation built around the Vancouver Dethbus logo. The logo h
 - **Seamless loop:** still logo, slow-to-fast spin, sparks and lens-distortion waves, zip out, short pause, accelerating flash back in, spin down to the starting frame.
 - **Short logo hold** of about 1.25 seconds before the spin starts.
 - **256-colour frames** to keep the zip small without visible banding.
+- **Two downloads:** the source video (`bootvideo.mp4`) for the Video to Bootanimation module, and a ready `bootanimation.zip`.
 - **Standard format:** a stored (uncompressed) `bootanimation.zip` with `desc.txt` and PNG part folders, as described in the [AOSP bootanimation format](https://android.googlesource.com/platform/frameworks/base/+/main/cmds/bootanimation/FORMAT.md).
 
 ## Install
 
-1. Download `bootanimation.zip` from [Releases](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases/latest).
+There are two ways to install it. Option 1 needs no PC and works with a write-protected `/system`.
+
+### Option 1: Video to Bootanimation module (recommended)
+
+[Video to Bootanimation](https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation) by rhythmcache turns an MP4 into a boot animation while it installs, for Magisk and KernelSU.
+
+1. Download `bootvideo.mp4` from [Releases](https://github.com/ThePrimalBreath/Dethbus-Bootanimation/releases/latest).
+2. Put it in the top of your internal storage, so the path is `/sdcard/bootvideo.mp4`.
+3. Download the module from its [releases page](https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/releases) and flash it in your root manager. It builds the boot animation from the video during the install.
+4. Reboot.
+
+> [!NOTE]
+> The module's own README lists MIUI and HyperOS as not tested yet, and notes that KernelSU can keep showing "flashing" after it finishes: once the log says "Done", go back. Optional settings (resolution, fps, install location) go in `/sdcard/cfg.txt`, as described in its README.
+
+### Option 2: Replace the zip by hand
+
+1. Download `bootanimation.zip` from [Releases](https://github.com/ThePrimalBreath/Dethbus-Bootanimation/releases/latest).
 2. Find where your phone keeps its stock animation:
 
    ```sh
    su -c "ls -l /system/media/bootanimation.zip /product/media/bootanimation.zip /oem/media/bootanimation.zip 2>/dev/null"
    ```
 
-3. If that folder is writable, rename the stock file to `bootanimation.zip.bak`, copy the new `bootanimation.zip` in its place, set its permissions to `644` (`rw-r--r--`) and reboot.
+3. If that folder is writable, rename the stock file to `bootanimation.zip.bak`, copy the new `bootanimation.zip` in its place, set its permissions to `644` (`rw-r--r--`) and reboot. To go back, delete the new file and rename the backup.
 
-> [!NOTE]
-> On most phones from Android 10 on, `/system` and `/product` are read-only and step 3 fails. A flashable KernelSU / Magisk / APatch module version is planned for those phones.
-
-To go back, delete the new file and rename `bootanimation.zip.bak` back to `bootanimation.zip`.
+On most phones from Android 10 on, `/system` and `/product` are read-only and this fails; use Option 1.
 
 ## Usage
 
@@ -47,11 +61,15 @@ Nothing to run: it plays on every boot. The preview above is a reduced version o
 ## Limitations
 
 - Made and tested on a Redmi Note 15 5G (HyperOS, 720 x 1594 preview). Other screen sizes scale it to fit, so it may look slightly stretched or letterboxed.
-- On kernels with SUSFS, mount hiding can stop the boot animation service from seeing a module-mounted file. The planned module will need to account for that.
+- On kernels with SUSFS, mount hiding can stop the boot animation service from seeing a module-mounted file. If Option 1 installs but the stock animation still plays, this is the likely cause.
 
 ## Contributing
 
 Bug reports and ideas are welcome through the [issue forms](https://github.com/ThePrimalBreath/dethbus-bootanimation/issues/new/choose). Read the [contributing guide](https://github.com/ThePrimalBreath/.github/blob/main/CONTRIBUTING.md) first. Changes are listed in the [CHANGELOG](CHANGELOG.md).
+
+## Credits
+
+Thanks to [rhythmcache](https://github.com/rhythmcache) for [Video to Bootanimation](https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation), which makes installing this from a plain video possible.
 
 ## License
 
