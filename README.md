@@ -1,12 +1,12 @@
 <div align="center">
 
-# Dethbus Boot Animation
+<h1><img src="assets/header.png" alt="Dethbus Boot Animation" width="820"></h1>
 
 **Custom Android boot animation with the Vancouver Dethbus logo**
 
-[![Release](https://img.shields.io/github/v/release/ThePrimalBreath/dethbus-bootanimation?style=flat-square)](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ThePrimalBreath/dethbus-bootanimation/total?style=flat-square)](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases)
-[![License](https://img.shields.io/github/license/ThePrimalBreath/dethbus-bootanimation?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/ThePrimalBreath/dethbus-bootanimation?style=flat-square&labelColor=1f092e&color=3f6e17)](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ThePrimalBreath/dethbus-bootanimation/total?style=flat-square&labelColor=1f092e&color=3f6e17)](https://github.com/ThePrimalBreath/dethbus-bootanimation/releases)
+[![License](https://img.shields.io/github/license/ThePrimalBreath/dethbus-bootanimation?style=flat-square&labelColor=1f092e&color=3f6e17)](LICENSE)
 
 <img src="assets/preview.webp" alt="The Vancouver Dethbus logo spins up throwing sparks, zips away, then flashes back in and spins down to a stop" width="260">
 
@@ -74,3 +74,13 @@ Thanks to [rhythmcache](https://github.com/rhythmcache) for [Video to Bootanimat
 ## License
 
 Free to use with credit; derivative works must use the same license. [GPL-3.0](LICENSE) © Primal Breath, with an attribution term under section 7(b) set out in [NOTICE.md](NOTICE.md).
+
+<div align="center">
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png">
+  <img src="assets/divider-light.png" alt="" width="420">
+</picture>
+<br>
+<a href="https://github.com/ThePrimalBreath">More from Primal Breath</a>
+</div>
