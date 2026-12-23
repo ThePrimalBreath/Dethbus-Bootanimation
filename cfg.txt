@@ -1,0 +1,14 @@
+# Settings for the Video to Bootanimation module.
+# Put this file and bootvideo.mp4 in the top of your internal storage (/sdcard).
+
+# Playback speed. bootvideo.mp4 is made for 30. If this is empty, the module
+# uses your screen's refresh rate and the animation plays several times too fast.
+fps=30
+
+# Empty = fill your screen. If the module says the bootanimation generation
+# failed, fill in both with your screen size, for example 1080 and 2400.
+width=
+height=
+
+audio=off
+output=auto
